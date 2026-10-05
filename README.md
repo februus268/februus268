@@ -45,6 +45,7 @@ Some of my work includes:
 - 🏫 **EduRoom** — Classroom scheduling and room booking platform
 - ✅ **TaskTracker CLI** — Command-line task management application
 - 💰 **ExpensesTracker CLI** — Command-line expense management application
+- 🌐 **Caching Proxy Server** — Node.js HTTP caching proxy server with request forwarding, response caching, CLI configuration, and cache management.
 
 More details, screenshots, technologies, and live demos are available on my portfolio.
 
