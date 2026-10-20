@@ -1,4 +1,4 @@
-# Hi, I'm Ngô Võ Công Quyến 👋
+# Hi, I'm Ngo Vo Cong Quyen 👋
 
 ### Information Technology Student | Software Development | AI
 
@@ -51,7 +51,7 @@ More details, screenshots, technologies, and live demos are available on my port
 
 ## 🌐 Portfolio
 
-👉 **[Visit my Portfolio](https://februus268.github.io/Portfolio/)**
+👉 **[Visit my Portfolio](https://portfolio.congquyennv123.workers.dev/)**
 
 ## 🤝 Connect With Me
 
