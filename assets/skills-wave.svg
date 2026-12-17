@@ -6,7 +6,12 @@
     .paper { fill:var(--paper); stroke:var(--border) }
     .name { fill:var(--ink); animation:enter 950ms ease-out both }
     .role { fill:var(--muted); animation:enter 950ms 190ms ease-out both }
-    .skill { fill:url(#skills-sweep) var(--ink); animation:skill-reveal 260ms calc(260ms + 115ms * var(--step)) ease-out both }
+    .skill {
+      fill:var(--ink);
+      animation:
+        skill-reveal 260ms calc(260ms + 115ms * var(--step)) ease-out both,
+        skill-wave 5s calc(2s + 200ms * var(--step)) ease-in-out infinite;
+    }
     .separator { fill:var(--separator) }
     .handle { fill:var(--accent) }
     .rail { stroke:var(--track) }
@@ -14,6 +19,11 @@
     .signal { fill:var(--accent) }
     @keyframes enter { from { opacity:.56; transform:translateY(14px) } to { opacity:1; transform:translateY(0) } }
     @keyframes skill-reveal { from { fill-opacity:0 } to { fill-opacity:1 } }
+    @keyframes skill-wave {
+      0%, 13%, 100% { fill:var(--ink) }
+      3% { fill:var(--sweep-violet) }
+      7% { fill:var(--sweep-blue) }
+    }
     @keyframes orbit {
       0%, 100% { transform:translate(0, 0) }
       23% { transform:translate(124px, 0) }
@@ -26,19 +36,8 @@
     }
     @media (prefers-reduced-motion:reduce) {
       .name, .role, .skill, .orbit { animation:none }
-      .skill { fill:var(--ink) }
     }
   </style>
-  <defs>
-    <linearGradient id="skills-sweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="250" y2="0" gradientTransform="translate(-260 0)">
-      <stop offset="0" style="stop-color:var(--ink)" />
-      <stop offset=".36" style="stop-color:var(--sweep-violet)" />
-      <stop offset=".65" style="stop-color:var(--sweep-blue)" />
-      <stop offset="1" style="stop-color:var(--ink)" />
-      <animateTransform attributeName="gradientTransform" type="translate" begin="1.95s"
-        dur="6s" values="-260 0; 920 0; 920 0" keyTimes="0; .46; 1" repeatCount="indefinite" />
-    </linearGradient>
-  </defs>
   <rect class="paper" x="1" y="1" width="918" height="365" rx="14" stroke-width="2" />
   <g font-family="system-ui, 'Segoe UI', sans-serif">
     <text class="handle" x="49" y="61" font-family="ui-monospace, Consolas, monospace" font-size="23">@februus268</text>
