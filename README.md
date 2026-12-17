@@ -1,4 +1,4 @@
-<img src="assets/skills-reveal.svg" width="1000" alt="Ngo Vo Cong Quyen, AI Software Engineer, @februus268. Skills: Python, Java, C/C++, SQL, HTML/CSS, FastAPI, Django, AWS, Cloudflare, GitHub Actions, Git, GitHub, and VS Code.">
+<img src="assets/skills-spectrum.svg" width="1000" alt="Ngo Vo Cong Quyen, AI Software Engineer, @februus268. Skills: Python, Java, C/C++, SQL, HTML/CSS, FastAPI, Django, AWS, Cloudflare, GitHub Actions, Git, GitHub, and VS Code.">
 
 <p align="center">
   <a href="https://portfolio.congquyennv123.workers.dev/"><img src="assets/links/portfolio.svg" width="110" alt="Portfolio"></a>&nbsp;
