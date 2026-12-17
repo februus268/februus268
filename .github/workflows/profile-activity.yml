@@ -32,8 +32,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/activity/snake.svg?color_snake=#8748cc&color_dots=#ede5f4,#d9baf6,#b782df,#935abc,#643487
-            assets/activity/snake-dark.svg?palette=github-dark&color_snake=#f5a985&color_dots=#272133,#523967,#775095,#a376c7,#d1aaf6
+            assets/activity/snake.svg?color_snake=#514ac7&color_dots=#e9ebf1,#d2d4ee,#aeb1e7,#8689db,#6265c8
+            assets/activity/snake-dark.svg?palette=github-dark&color_snake=#aaa8ff&color_dots=#252a35,#363e60,#505f8d,#687cb4,#91a1d5
 
       - name: Respect reduced motion
         run: |

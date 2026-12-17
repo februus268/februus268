@@ -1,25 +1,43 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/playful-banner.jpg">
-  <img src="assets/playful-banner.gif" width="1000" alt="Hi, I’m Ngo Vo Cong Quyen, AI Software Engineer. A mint-green robot sits on a purple laptop.">
-</picture>
+<img src="assets/profile-intro.svg" width="1000" alt="Ngo Vo Cong Quyen, AI Software Engineer, @februus268">
 
-I like building software, experimenting with AI, and getting ideas out of the notebook and into people’s hands.
+I build software, experiment with AI, and turn ideas into tools people can use.
 
-<p align="center">
-  <a href="https://portfolio.congquyennv123.workers.dev/"><img src="assets/link-portfolio.png" width="126" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/cong-quyen-nv-01b854429/"><img src="assets/link-linkedin.png" width="126" alt="LinkedIn"></a>
-  <a href="https://github.com/februus268?tab=repositories"><img src="assets/link-repos.png" width="126" alt="Repositories"></a>
-</p>
+[**Portfolio ↗**](https://portfolio.congquyennv123.workers.dev/) &nbsp;·&nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/cong-quyen-nv-01b854429/) &nbsp;·&nbsp; [**Repositories ↗**](https://github.com/februus268?tab=repositories)
 
-### ✦ Featured projects
+## Featured projects
 
-[**EduRoom**](https://github.com/februus268/EduRoom) · [**CapCut Template Agent**](https://github.com/februus268/capcut-template-agent) · [**Utelity**](https://github.com/februus268/Utelity) · [**VietGoo**](https://github.com/februus268/VietGoo)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/februus268/EduRoom">EduRoom ↗</a></strong></p>
+      <p>Classroom scheduling and room booking for Vietnamese high schools.</p>
+      <code>Python</code> <code>Django</code>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/februus268/capcut-template-agent">CapCut Template Agent ↗</a></strong></p>
+      <p>Multi-agent pipeline for beat detection, asset generation, and CapCut timelines.</p>
+      <code>Python</code> <code>LangGraph</code> <code>Librosa</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/februus268/Utelity">Utelity ↗</a></strong></p>
+      <p>Browser extension for finding HCMUTE campus events and official sign-up links.</p>
+      <code>JavaScript</code> <code>Python</code> <code>Cloudflare</code>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/februus268/VietGoo">VietGoo ↗</a></strong></p>
+      <p>AI travel companion for exploring Vietnamese landmarks through local stories and audio tours.</p>
+      <code>TypeScript</code> <code>Gemini API</code>
+    </td>
+  </tr>
+</table>
 
-### 📊 GitHub Stats
+## GitHub Stats
 
 <a href="https://github.com/februus268?tab=repositories"><img src="assets/activity/github-stats.svg" width="1000" alt="GitHub Stats for februus268: stars earned, public repositories, and merged pull requests"></a>
 
-### 🐍 Contribution snake
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">

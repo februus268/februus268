@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246" role="img" aria-labelledby="title">
+  <title id="title">Ngo Vo Cong Quyen · AI Software Engineer · @februus268</title>
+  <style>
+    svg { --paper:#f7f8fa; --border:#dfe3e9; --ink:#172033; --muted:#49556a; --accent:#514ac7; --track:#d9dcea }
+    .paper { fill:var(--paper); stroke:var(--border) }
+    .name { fill:var(--ink); animation:enter 680ms ease-out both }
+    .role { fill:var(--muted); animation:enter 680ms 160ms ease-out both }
+    .handle { fill:var(--accent) }
+    .rail { stroke:var(--track) }
+    .orbit { animation:orbit 6s ease-in-out infinite }
+    .signal { fill:var(--accent) }
+    @keyframes enter { from { opacity:.82; transform:translateY(7px) } to { opacity:1; transform:translateY(0) } }
+    @keyframes orbit {
+      0%, 100% { transform:translate(0, 0) }
+      23% { transform:translate(124px, 0) }
+      46% { transform:translate(124px, 64px) }
+      69% { transform:translate(0, 64px) }
+      92% { transform:translate(0, 0) }
+    }
+    @media (prefers-color-scheme:dark) {
+      svg { --paper:#151921; --border:#303745; --ink:#f0f3f9; --muted:#bdc6d8; --accent:#aaa8ff; --track:#414962 }
+    }
+    @media (prefers-reduced-motion:reduce) { .name, .role, .orbit { animation:none } }
+  </style>
+  <rect class="paper" x="1" y="1" width="918" height="244" rx="14" stroke-width="2" />
+  <g font-family="system-ui, 'Segoe UI', sans-serif">
+    <text class="handle" x="49" y="61" font-family="ui-monospace, Consolas, monospace" font-size="23">@februus268</text>
+    <text class="name" x="45" y="134" font-size="64" font-weight="720" letter-spacing="-2">Ngo Vo Cong Quyen</text>
+    <text class="role" x="49" y="190" font-size="35" font-weight="550">AI Software Engineer</text>
+  </g>
+  <g aria-hidden="true">
+    <path class="rail" d="M715 87h124v64H715z M715 119h124 M777 87v64" fill="none" stroke-width="2" />
+    <circle class="signal" cx="777" cy="119" r="4" />
+    <circle class="signal orbit" cx="715" cy="87" r="6" />
+  </g>
+</svg>
