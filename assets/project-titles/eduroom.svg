@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="36" viewBox="0 0 252 36" role="img" aria-label="EduRoom">
+  <style>
+    text {fill:#4039a2}
+    @media (prefers-color-scheme:dark) {text {fill:#c4c1ff}}
+  </style>
+  <text x="126" y="30" text-anchor="middle" font-size="21" font-weight="670" font-family="system-ui,'Segoe UI',sans-serif">EduRoom</text>
+</svg>
