@@ -2,20 +2,18 @@
   <title id="title">Ngo Vo Cong Quyen · AI Software Engineer · @februus268</title>
   <desc id="skills">Python, Java, C/C++, SQL, HTML/CSS, FastAPI, Django, AWS, Cloudflare, GitHub Actions, Git, GitHub, and VS Code.</desc>
   <style>
-    svg { --paper:#f7f8fa; --border:#dfe3e9; --ink:#172033; --muted:#49556a; --accent:#514ac7; --track:#d9dcea }
+    svg { --paper:#f7f8fa; --border:#dfe3e9; --ink:#172033; --muted:#49556a; --accent:#514ac7; --track:#d9dcea; --separator:#9299a6 }
     .paper { fill:var(--paper); stroke:var(--border) }
     .name { fill:var(--ink); animation:enter 950ms ease-out both }
     .role { fill:var(--muted); animation:enter 950ms 190ms ease-out both }
-    .skill { fill:var(--ink); animation:skill-wave 6s var(--delay) ease-in-out infinite }
+    .skill { fill:var(--ink); animation:skill-reveal 260ms calc(260ms + 115ms * var(--step)) ease-out both }
+    .separator { fill:var(--separator) }
     .handle { fill:var(--accent) }
     .rail { stroke:var(--track) }
     .orbit { animation:orbit 6s ease-in-out infinite }
     .signal { fill:var(--accent) }
     @keyframes enter { from { opacity:.56; transform:translateY(14px) } to { opacity:1; transform:translateY(0) } }
-    @keyframes skill-wave {
-      0%, 23%, 100% { fill:var(--ink); transform:translateX(0) }
-      10% { fill:var(--accent); transform:translateX(14px) }
-    }
+    @keyframes skill-reveal { from { fill-opacity:0 } to { fill-opacity:1 } }
     @keyframes orbit {
       0%, 100% { transform:translate(0, 0) }
       23% { transform:translate(124px, 0) }
@@ -24,7 +22,7 @@
       92% { transform:translate(0, 0) }
     }
     @media (prefers-color-scheme:dark) {
-      svg { --paper:#151921; --border:#303745; --ink:#f0f3f9; --muted:#bdc6d8; --accent:#aaa8ff; --track:#414962 }
+      svg { --paper:#151921; --border:#303745; --ink:#f0f3f9; --muted:#bdc6d8; --accent:#aaa8ff; --track:#414962; --separator:#8c96aa }
     }
     @media (prefers-reduced-motion:reduce) { .name, .role, .skill, .orbit { animation:none } }
   </style>
@@ -35,9 +33,9 @@
     <text class="role" x="49" y="190" font-size="35" font-weight="550">AI Software Engineer</text>
     <path class="rail" d="M49 219h48" stroke-width="2" />
     <g font-size="28">
-      <text class="skill" style="--delay:140ms" x="49" y="261">Python · Java · C/C++ · SQL · HTML/CSS</text>
-      <text class="skill" style="--delay:650ms" x="49" y="300">FastAPI · Django · AWS · Cloudflare · GitHub Actions</text>
-      <text class="skill" style="--delay:1160ms" x="49" y="339">Git · GitHub · VS Code</text>
+      <text x="49" y="261"><tspan class="skill" style="--step:0">Python</tspan><tspan class="skill" style="--step:1"><tspan class="separator">&#160;│&#160;</tspan>Java</tspan><tspan class="skill" style="--step:2"><tspan class="separator">&#160;│&#160;</tspan>C/C++</tspan><tspan class="skill" style="--step:3"><tspan class="separator">&#160;│&#160;</tspan>SQL</tspan><tspan class="skill" style="--step:4"><tspan class="separator">&#160;│&#160;</tspan>HTML/CSS</tspan></text>
+      <text x="49" y="300"><tspan class="skill" style="--step:5">FastAPI</tspan><tspan class="skill" style="--step:6"><tspan class="separator">&#160;│&#160;</tspan>Django</tspan><tspan class="skill" style="--step:7"><tspan class="separator">&#160;│&#160;</tspan>AWS</tspan><tspan class="skill" style="--step:8"><tspan class="separator">&#160;│&#160;</tspan>Cloudflare</tspan><tspan class="skill" style="--step:9"><tspan class="separator">&#160;│&#160;</tspan>GitHub Actions</tspan></text>
+      <text x="49" y="339"><tspan class="skill" style="--step:10">Git</tspan><tspan class="skill" style="--step:11"><tspan class="separator">&#160;│&#160;</tspan>GitHub</tspan><tspan class="skill" style="--step:12"><tspan class="separator">&#160;│&#160;</tspan>VS Code</tspan></text>
     </g>
   </g>
   <g aria-hidden="true">
