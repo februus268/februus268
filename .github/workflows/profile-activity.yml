@@ -1,0 +1,64 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - '.github/scripts/profile_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Draw contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/activity/snake.svg?color_snake=#8748cc&color_dots=#ede5f4,#d9baf6,#b782df,#935abc,#643487
+            assets/activity/snake-dark.svg?palette=github-dark&color_snake=#f5a985&color_dots=#272133,#523967,#775095,#a376c7,#d1aaf6
+
+      - name: Respect reduced motion
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          for path in Path('assets/activity').glob('snake*.svg'):
+              svg = path.read_text(encoding='utf-8')
+              css = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}'
+              path.write_text(svg.replace('</style>', css + '</style>', 1), encoding='utf-8')
+          PY
+
+      - name: Draw GitHub Stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python .github/scripts/profile_stats.py "$PROFILE_LOGIN" assets/activity/github-stats.svg
+
+      - name: Publish images
+        run: |
+          git add -- assets/activity/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh GitHub Stats and contribution snake'
+          git push origin HEAD:main
