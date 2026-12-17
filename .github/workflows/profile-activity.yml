@@ -2,7 +2,9 @@ name: Refresh profile activity
 
 on:
   schedule:
+    # Refresh both assets at 02:23 UTC and only Stats at the other hours.
     - cron: '23 2 * * *'
+    - cron: '23 0-1,3-23 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,6 +30,8 @@ jobs:
           ref: main
 
       - name: Draw contribution snake
+        id: snake
+        if: github.event_name != 'schedule' || github.event.schedule == '23 2 * * *'
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -36,6 +40,7 @@ jobs:
             assets/activity/snake-dark.svg?palette=github-dark&color_snake=#aaa8ff&color_dots=#252a35,#363e60,#505f8d,#687cb4,#91a1d5
 
       - name: Respect reduced motion
+        if: steps.snake.outcome == 'success'
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -60,5 +65,5 @@ jobs:
           fi
           git -c user.name='github-actions[bot]' \
             -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Refresh GitHub Stats and contribution snake'
+            commit -m 'Refresh profile activity images'
           git push origin HEAD:main
