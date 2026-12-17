@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="48" viewBox="0 0 132 48" role="img" aria-label="Repos">
+  <style>
+    .body {fill:#fbf0df;stroke:#ecd7b5}
+    .icon {fill:#f5e2c3}
+    .label {fill:#172033}
+    @media (prefers-color-scheme:dark) {
+      .body {fill:#2d2723;stroke:#604b3a}
+      .icon {fill:#493a30}
+      .label {fill:#f0f3f9}
+    }
+  </style>
+  <rect class="body" x="1" y="1" width="130" height="46" rx="10" stroke-width="2" />
+  <rect class="icon" x="9" y="9" width="30" height="30" rx="7" />
+  <text x="24" y="30" text-anchor="middle" font-size="19" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif">📦</text>
+  <text class="label" x="49" y="30" font-size="17" font-weight="650" font-family="system-ui,'Segoe UI',sans-serif">Repos</text>
+</svg>
