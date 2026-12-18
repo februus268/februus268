@@ -25,7 +25,7 @@
     <td width="530" valign="top" align="center">
       <p><a href="https://github.com/februus268/Utelity"><img src="assets/project-titles/utelity.svg" width="216" alt="Utelity"></a></p>
       <p>Browser extension for campus events<br>and official HCMUTE sign-up links.</p>
-      <code>JavaScript</code> <code>Python</code> <code>Cloudflare</code>
+      <code>JavaScript</code> <code>HTML/CSS</code> <code>Manifest V3</code>
     </td>
     <td width="530" valign="top" align="center">
       <p><a href="https://github.com/februus268/VietGoo"><img src="assets/project-titles/vietgoo.svg" width="216" alt="VietGoo"></a></p>
