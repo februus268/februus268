@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="181" viewBox="0 0 920 181" role="img" aria-labelledby="title description">
   <title id="title">GitHub Stats</title>
-  <desc id="description">29 stars earned, 10 public repositories, 0 merged public pull requests.</desc>
+  <desc id="description">30 stars earned, 11 public repositories, 1 merged public pull requests.</desc>
   <style>
     svg { --paper:#f7f8fa; --border:#dfe3e9; --ink:#172033; --muted:#49556a; --accent:#514ac7 }
     .paper { fill:var(--paper); stroke:var(--border) }
@@ -21,7 +21,7 @@
   <g font-family="system-ui, 'Segoe UI', sans-serif">
     <g transform="translate(32,0)">
       <g class="metric" style="--delay:0ms">
-        <text class="value" x="8" y="81" font-size="57" font-weight="720">29</text>
+        <text class="value" x="8" y="81" font-size="57" font-weight="720">30</text>
         <text class="label" x="9" y="123" font-size="27">Stars earned</text>
       </g>
       <path class="rail" d="M9 151h48" stroke-width="2" />
@@ -29,7 +29,7 @@
     </g>
     <g transform="translate(324,0)">
       <g class="metric" style="--delay:160ms">
-        <text class="value" x="8" y="81" font-size="57" font-weight="720">10</text>
+        <text class="value" x="8" y="81" font-size="57" font-weight="720">11</text>
         <text class="label" x="9" y="123" font-size="27">Public repos</text>
       </g>
       <path class="rail" d="M9 151h48" stroke-width="2" />
@@ -37,7 +37,7 @@
     </g>
     <g transform="translate(616,0)">
       <g class="metric" style="--delay:320ms">
-        <text class="value" x="8" y="81" font-size="57" font-weight="720">0</text>
+        <text class="value" x="8" y="81" font-size="57" font-weight="720">1</text>
         <text class="label" x="9" y="123" font-size="27">Merged PRs</text>
       </g>
       <path class="rail" d="M9 151h48" stroke-width="2" />
